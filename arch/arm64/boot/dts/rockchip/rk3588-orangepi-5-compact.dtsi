@@ -1240,6 +1240,7 @@
 
 &uart7 {
 	status = "okay";
+	/delete-property/ dmas;
 	pinctrl-names = "default";
 	pinctrl-0 = <&uart7m0_xfer &uart7m0_ctsn>;
 };
