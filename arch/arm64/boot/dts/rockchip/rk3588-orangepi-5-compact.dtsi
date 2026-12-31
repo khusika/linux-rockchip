@@ -505,6 +505,7 @@
 &gpu {
 	mali-supply = <&vdd_gpu_s0>;
 	mem-supply = <&vdd_gpu_mem_s0>;
+	power-off-delay-ms = <200>;
 	status = "okay";
 };
 
